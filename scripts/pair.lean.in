@@ -1,0 +1,28 @@
+-- Compiled together with freshly issued Case0 (good) and Case1 (bad).
+open AsyncNAV
+
+/-- Every EVM observation and every journal payee and amount are preserved. -/
+theorem sameMovements : Case0.sample.unpriced = Case1.sample.unpriced := by decide +kernel
+
+theorem wrongStrike :
+    Case1.sample.balanced = true ∧ Case1.sample.drifts.length = 4 ∧
+    (∀ x ∈ Case1.sample.drifts, x.paid ≠ x.repriced) ∧ ¬ Valid Case1.sample := by
+  have four : Case1.sample.drifts.length = 4 := by decide +kernel
+  refine ⟨by decide +kernel, four, ?_, ?_⟩
+  · have all : Case1.sample.drifts.all (fun d => decide (d.paid ≠ d.repriced)) = true := by
+      decide +kernel
+    simpa only [List.all_eq_true, decide_eq_true_eq] using all
+  · intro h
+    rw [h.noDrift] at four
+    contradiction
+
+/-- No checker that drops the journal pricing fields can classify all
+windows correctly, even if it keeps every individual beneficiary and amount. -/
+theorem priceInformationNecessary :
+    ¬ ∃ audit : Trace → Bool, ∀ t, audit t.unpriced = check t := by
+  rintro ⟨audit, h⟩
+  have ok := h Case0.sample
+  have bad := h Case1.sample
+  rw [sameMovements, Case0.checked] at ok
+  rw [Case1.rejected] at bad
+  exact Bool.false_ne_true (bad.symm.trans ok)

@@ -1,0 +1,215 @@
+{
+  "venue": {
+    "asset": "0x5bedd2f0d3fb230fc7575fff83e03d688599f02d",
+    "vault": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+    "sleeve": "0x0e1a3b5756a695c9d154c8751873cec3336fb07f",
+    "safe": "0x0000000000000000000000000000000000710002",
+    "silo": "0xf585ba4d559c73d67525a5544b5c2075bb853a55",
+    "valuer": "0x0000000000000000000000000000000000710003"
+  },
+  "opening": {
+    "atBlock": 21,
+    "balances": {
+      "cash": 600000000,
+      "supply": 1000000000000000000000,
+      "assets": 1000000000,
+      "heldCash": 0,
+      "heldShares": 0,
+      "siloCash": 0,
+      "siloShares": 0
+    },
+    "depositEpoch": 3,
+    "redeemEpoch": 2,
+    "position": {
+      "units": 400000000,
+      "issued": 500000019,
+      "backing": 500000019
+    }
+  },
+  "rounds": [
+    {
+      "mark": {
+        "atBlock": 24,
+        "cash": 600000000,
+        "supply": 1000000000000000000000,
+        "units": 400000000,
+        "issued": 500000019,
+        "backing": 508000020,
+        "preview": 406400000,
+        "proposedAt": 25,
+        "settledAt": 26,
+        "valuer": "0x0000000000000000000000000000000000710003",
+        "settler": "0x0000000000000000000000000000000000710002",
+        "proposed": 1006400000,
+        "applied": 1006400000,
+        "movement": {
+          "token": "0x5bedd2f0d3fb230fc7575fff83e03d688599f02d",
+          "source": "0x0000000000000000000000000000000000710001",
+          "destination": "0x0e1a3b5756a695c9d154c8751873cec3336fb07f",
+          "amount": 8000001
+        }
+      },
+      "subscriptions": {
+        "epoch": 3,
+        "settlement": 3,
+        "navAfter": 1013500099,
+        "supplyAfter": 1007054947337087789808,
+        "assets": 7100099,
+        "shares": 7054947337087789808,
+        "cashFlow": {
+          "token": "0x5bedd2f0d3fb230fc7575fff83e03d688599f02d",
+          "source": "0xf585ba4d559c73d67525a5544b5c2075bb853a55",
+          "destination": "0x0000000000000000000000000000000000710002",
+          "amount": 7100099
+        },
+        "shareFlow": {
+          "token": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+          "source": "0x0000000000000000000000000000000000000000",
+          "destination": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+          "amount": 7054947337087789808
+        },
+        "orders": [
+          {
+            "requestedAt": 22,
+            "owner": "0x0000000000000000000000000000000000710065",
+            "controller": "0x0000000000000000000000000000000000710065",
+            "sender": "0x0000000000000000000000000000000000710065",
+            "epoch": 3,
+            "quantity": 7100099,
+            "escrow": {
+              "token": "0x5bedd2f0d3fb230fc7575fff83e03d688599f02d",
+              "source": "0x0000000000000000000000000000000000710065",
+              "destination": "0xf585ba4d559c73d67525a5544b5c2075bb853a55",
+              "amount": 7100099
+            },
+            "locked": {
+              "pending": 7100099,
+              "claimable": 0
+            },
+            "ready": {
+              "pending": 0,
+              "claimable": 7100099
+            },
+            "quote": 7054947337087789808,
+            "claim": {
+              "atBlock": 28,
+              "sender": "0x0000000000000000000000000000000000710065",
+              "controller": "0x0000000000000000000000000000000000710065",
+              "receiver": "0x0000000000000000000000000000000000710065",
+              "spent": 7100099,
+              "paid": 7054947337087789808,
+              "transfer": {
+                "token": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+                "source": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+                "destination": "0x0000000000000000000000000000000000710065",
+                "amount": 7054947337087789808
+              }
+            },
+            "done": {
+              "pending": 0,
+              "claimable": 0
+            },
+            "booking": {
+              "epoch": 3,
+              "settledAt": 26,
+              "nav": 1006400000,
+              "supply": 1000000000000000000000,
+              "beneficiary": "0x0000000000000000000000000000000000710065",
+              "paid": 7054947337087789808
+            }
+          }
+        ]
+      },
+      "redemptions": {
+        "epoch": 2,
+        "settlement": 2,
+        "navAfter": 1011487300,
+        "supplyAfter": 1005054947337087789805,
+        "assets": 2012799,
+        "shares": 2000000000000000003,
+        "cashFlow": {
+          "token": "0x5bedd2f0d3fb230fc7575fff83e03d688599f02d",
+          "source": "0x0000000000000000000000000000000000710002",
+          "destination": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+          "amount": 2012799
+        },
+        "shareFlow": {
+          "token": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+          "source": "0xf585ba4d559c73d67525a5544b5c2075bb853a55",
+          "destination": "0x0000000000000000000000000000000000000000",
+          "amount": 2000000000000000003
+        },
+        "orders": [
+          {
+            "requestedAt": 23,
+            "owner": "0x00000000000000000000000000000000007100c9",
+            "controller": "0x00000000000000000000000000000000007100c9",
+            "sender": "0x00000000000000000000000000000000007100c9",
+            "epoch": 2,
+            "quantity": 2000000000000000003,
+            "escrow": {
+              "token": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+              "source": "0x00000000000000000000000000000000007100c9",
+              "destination": "0xf585ba4d559c73d67525a5544b5c2075bb853a55",
+              "amount": 2000000000000000003
+            },
+            "locked": {
+              "pending": 2000000000000000003,
+              "claimable": 0
+            },
+            "ready": {
+              "pending": 0,
+              "claimable": 2000000000000000003
+            },
+            "quote": 2012799,
+            "claim": {
+              "atBlock": 27,
+              "sender": "0x00000000000000000000000000000000007100c9",
+              "controller": "0x00000000000000000000000000000000007100c9",
+              "receiver": "0x00000000000000000000000000000000007100c9",
+              "spent": 2000000000000000003,
+              "paid": 2012799,
+              "transfer": {
+                "token": "0x5bedd2f0d3fb230fc7575fff83e03d688599f02d",
+                "source": "0xecb90357232e9ec1416208a0607b9dd78c856213",
+                "destination": "0x00000000000000000000000000000000007100c9",
+                "amount": 2012799
+              }
+            },
+            "done": {
+              "pending": 0,
+              "claimable": 0
+            },
+            "booking": {
+              "epoch": 2,
+              "settledAt": 26,
+              "nav": 1013500099,
+              "supply": 1007054947337087789808,
+              "beneficiary": "0x00000000000000000000000000000000007100c9",
+              "paid": 2012799
+            }
+          }
+        ]
+      },
+      "post": {
+        "cash": 605087300,
+        "supply": 1005054947337087789805,
+        "assets": 1011487300,
+        "heldCash": 2012799,
+        "heldShares": 7054947337087789808,
+        "siloCash": 0,
+        "siloShares": 0
+      }
+    }
+  ],
+  "cutoff": 26,
+  "closing": {
+    "cash": 605087300,
+    "supply": 1005054947337087789805,
+    "assets": 1011487300,
+    "heldCash": 0,
+    "heldShares": 0,
+    "siloCash": 0,
+    "siloShares": 0
+  }
+}

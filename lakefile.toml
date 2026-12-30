@@ -1,0 +1,9 @@
+name = "lean-async-nav"
+version = "0.1.0"
+defaultTargets = ["AsyncNAV"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "AsyncNAV"
